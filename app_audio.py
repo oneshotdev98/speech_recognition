@@ -1,4 +1,3 @@
-# Development commit 0
 import speech_recognition as sr
 
 recognizer = sr.Recognizer()

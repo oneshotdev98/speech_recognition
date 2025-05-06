@@ -1,4 +1,3 @@
-<!-- Development commit 0 -->
 <h1 align = "center"> Speech Recognition in Python </h1>
 
 

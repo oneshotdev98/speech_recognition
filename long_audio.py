@@ -1,4 +1,3 @@
-# Development commit 0
 import os 
 from pydub import AudioSegment
 import speech_recognition as sr
